@@ -4,28 +4,30 @@
     "id": "linkoping",
     "name": "Linköping"
   },
-  "generatedAt": "2026-12-03T05:29:11.413Z",
+  "generatedAt": "2026-12-04T06:17:15.192Z",
   "chains": [
     {
       "chain": "ICA",
       "source": "tjek-ereklamblad",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-03T05:05:30.408Z",
-      "lastSuccessAt": "2026-12-03T05:19:00.221Z"
+      "status": "stale",
+      "lastAttemptAt": "2026-12-04T05:59:22.836Z",
+      "lastSuccessAt": "2026-12-03T05:19:00.221Z",
+      "error": "Ogiltigt svar från Tjek (erbjudande F8AFFTDbEHd1fx1cibctI): fältet value har ett oväntat format."
     },
     {
       "chain": "Coop",
       "source": "coop-tjek",
-      "status": "ok",
-      "lastAttemptAt": "2026-12-03T05:19:00.234Z",
-      "lastSuccessAt": "2026-12-03T05:25:20.819Z"
+      "status": "stale",
+      "lastAttemptAt": "2026-12-04T06:12:38.291Z",
+      "lastSuccessAt": "2026-12-03T05:25:20.819Z",
+      "error": "Ogiltigt svar från Tjek (erbjudande CSfwcDkLLG8KfnxysM7iN): fältet value har ett oväntat format."
     },
     {
       "chain": "Hemköp",
       "source": "hemkop-first-party",
       "status": "ok",
-      "lastAttemptAt": "2026-12-03T05:25:20.826Z",
-      "lastSuccessAt": "2026-12-03T05:29:11.405Z"
+      "lastAttemptAt": "2026-12-04T06:13:24.820Z",
+      "lastSuccessAt": "2026-12-04T06:17:15.184Z"
     }
   ],
   "stores": [
@@ -12192,24 +12194,6 @@
       "sourceCategory": "frozen"
     },
     {
-      "id": "coop:R5G40rz499633RjY21m0n:8gpoctS1wEPSfdVnsqu4r",
-      "chain": "Coop",
-      "storeId": "Coop:R5G40rz499633RjY21m0n",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FAY_o8jvI%2Fp-3.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.39&y2r=0.67&s=f2044f27dd9218fd21fd68f9525ec230",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:R5G40rz499633RjY21m0n:HNz-boVOAd-GeAm-BzU42",
       "chain": "Coop",
       "storeId": "Coop:R5G40rz499633RjY21m0n",
@@ -12825,24 +12809,6 @@
       "sourceCategory": "fruits-and-vegetables"
     },
     {
-      "id": "coop:lSegmZB4MZVpS_3lKyiRv:xUjWwliYQDSEfRZP-_9C5",
-      "chain": "Coop",
-      "storeId": "Coop:lSegmZB4MZVpS_3lKyiRv",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FXSeXtniQ%2Fp-2.webp&w=300&x1r=0.49&x2r=0.94&y1r=0.39&y2r=0.675&s=559aa022da849a0095a539508d6d0628",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:lSegmZB4MZVpS_3lKyiRv:0lSVxv_em8GdtcVbOCkjn",
       "chain": "Coop",
       "storeId": "Coop:lSegmZB4MZVpS_3lKyiRv",
@@ -13438,24 +13404,6 @@
       "validFrom": "2026-11-30",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9ZBeol1y%2Fp-2.webp&w=300&x1r=0.655&x2r=0.985&y1r=0.725&y2r=0.97&s=639b786bc26e43fefa16d7f983d4773c",
       "sourceCategory": "meat-and-fish"
-    },
-    {
-      "id": "coop:bg7jH8_cxjKU8dkhF82SS:-NPD2ZEjyk1oWjl_guIYY",
-      "chain": "Coop",
-      "storeId": "Coop:bg7jH8_cxjKU8dkhF82SS",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9ZBeol1y%2Fp-3.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.39&y2r=0.67&s=96ec9e3bd8b6e63922d097c0ed732d85",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:bg7jH8_cxjKU8dkhF82SS:9voCMUflndAzGsKOrAV7l",
@@ -14073,24 +14021,6 @@
       "sourceCategory": "fruits-and-vegetables"
     },
     {
-      "id": "coop:ysuWxKzypOwSApUcvAZ4b:uQNm2f16YNWfY-OiSQ7Tn",
-      "chain": "Coop",
-      "storeId": "Coop:ysuWxKzypOwSApUcvAZ4b",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fx-nOzn4J%2Fp-2.webp&w=300&x1r=0.49&x2r=0.94&y1r=0.39&y2r=0.675&s=bd88cbfe8a8449e0ae62544727557c42",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:ysuWxKzypOwSApUcvAZ4b:jselzv3xDBmdMJ5CthLWJ",
       "chain": "Coop",
       "storeId": "Coop:ysuWxKzypOwSApUcvAZ4b",
@@ -14686,24 +14616,6 @@
       "validFrom": "2026-11-30",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F8oGNgyay%2Fp-2.webp&w=300&x1r=0.655&x2r=0.985&y1r=0.725&y2r=0.97&s=d3707c086010e6f1f3a1c23b1d3ad2f8",
       "sourceCategory": "meat-and-fish"
-    },
-    {
-      "id": "coop:Ca-zEv5nLUp_AhPVz5VoL:ml4lAtQGqZ8UiZLYJ8mtx",
-      "chain": "Coop",
-      "storeId": "Coop:Ca-zEv5nLUp_AhPVz5VoL",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F8oGNgyay%2Fp-3.webp&w=300&x1r=0.51&x2r=0.96&y1r=0.39&y2r=0.67&s=a7eaab0d6c5d571d8f1977d51db15cfc",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:Ca-zEv5nLUp_AhPVz5VoL:pvSjEoM8oQAuu2muJk7A8",
@@ -15630,24 +15542,6 @@
       "sourceCategory": "bread-and-cakes"
     },
     {
-      "id": "coop:IWyPU7A15Dwpu5ole0K8q:SENMpGhLG9nd-FqeAK8iP",
-      "chain": "Coop",
-      "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKqeUklgV%2Fp-2.webp&w=300&x1r=0.25&x2r=0.48&y1r=0.68&y2r=0.92&s=6e968a5d93057be235bd139edf790939",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:IWyPU7A15Dwpu5ole0K8q:CLz69eJGdoKJG7RBF8PUh",
       "chain": "Coop",
       "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
@@ -16335,24 +16229,6 @@
       "sourceCategory": "bread-and-cakes"
     },
     {
-      "id": "coop:IWyPU7A15Dwpu5ole0K8q:ln2GFnofLlkFlXNFhB-_j",
-      "chain": "Coop",
-      "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKqeUklgV%2Fp-8.webp&w=300&x1r=0.5&x2r=0.91&y1r=0.395&y2r=0.655&s=7646e2f17333c7461ae233de437239cc",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:IWyPU7A15Dwpu5ole0K8q:b8v97GWOUq9nzolqKU0a8",
       "chain": "Coop",
       "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
@@ -16935,24 +16811,6 @@
       "validFrom": "2026-11-30",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKqeUklgV%2Fp-14.webp&w=300&x1r=0.05&x2r=0.91&y1r=0.42&y2r=0.8&s=3d146dffbbfed03c894157c6175a2113",
       "sourceCategory": "beverages"
-    },
-    {
-      "id": "coop:IWyPU7A15Dwpu5ole0K8q:7qMLTkCZWEG0fVmN0ChNx",
-      "chain": "Coop",
-      "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
-      "name": "Chokladkaka",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-03",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "100 g",
-      "price": 59,
-      "unitPrice": 196.66666666666666,
-      "priceUnit": "kg",
-      "comparisonPriceText": "196,67 kr/kg",
-      "validFrom": "2026-12-03",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FKqeUklgV%2Fp-16.webp&w=300&x1r=0.578&x2r=0.902&y1r=0.237&y2r=0.334&s=fe0012e638b55f4d2ed19d15afbcd352",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:IWyPU7A15Dwpu5ole0K8q:z9MWYr-VYq1SihJHNOzSB",
@@ -19240,7 +19098,7 @@
       "price": 10,
       "unitPrice": 10,
       "priceUnit": "st",
-      "regularPrice": 14.9,
+      "regularPrice": 10,
       "comparisonPriceText": "30,03/kg",
       "validFrom": "2026-12-03",
       "imageUrl": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042012252_C1N1_s01",
@@ -19260,7 +19118,7 @@
       "price": 10,
       "unitPrice": 10,
       "priceUnit": "st",
-      "regularPrice": 19.9,
+      "regularPrice": 10,
       "comparisonPriceText": "10,00/kg",
       "validFrom": "2026-12-03",
       "imageUrl": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042000266_C1L1_s01",
@@ -19280,7 +19138,7 @@
       "price": 10,
       "unitPrice": 10,
       "priceUnit": "st",
-      "regularPrice": 14.9,
+      "regularPrice": 10,
       "comparisonPriceText": "37,04/kg",
       "validFrom": "2026-12-03",
       "imageUrl": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042005186_C1L0_s01",
@@ -19300,7 +19158,7 @@
       "price": 3,
       "unitPrice": 3,
       "priceUnit": "st",
-      "regularPrice": 6.9,
+      "regularPrice": 3,
       "comparisonPriceText": "20,00/kg",
       "validFrom": "2026-12-03",
       "imageUrl": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042000099_C1N0_s01",
@@ -20728,27 +20586,6 @@
       "sourceCategory": "barn|grot-och-valling"
     },
     {
-      "id": "hemkop:Hemköp:4193:Levainbr%C3%B6d%3ADafg%C3%A5rds:LOYALTY%3AMixMatchPricePromotion%3A30%2F11-2026%3A06%2F12-2026%3A25%20kr%2Fst",
-      "chain": "Hemköp",
-      "storeId": "Hemköp:4193",
-      "name": "Levainbröd",
-      "mechanicText": "25 kr/st",
-      "category": "Övrigt",
-      "validTo": "2026-12-06",
-      "sourceUrl": "https://www.hemkop.se/search/campaigns/offline?q=4193&type=PERSONAL_GENERAL&page=0&size=30&disableMimerSort=true",
-      "brand": "Dafgårds",
-      "packageSize": "600g",
-      "quantity": 1,
-      "price": 25,
-      "unitPrice": 25,
-      "priceUnit": "st",
-      "regularPrice": 34.02,
-      "comparisonPriceText": "41,67/kg",
-      "validFrom": "2026-11-30",
-      "imageUrl": "https://assets.axfood.se/image/upload/f_auto,t_200/07310960053019_C1L1_s01",
-      "sourceCategory": "brod-och-kakor|brod|farskt-brod"
-    },
-    {
       "id": "hemkop:Hemköp:4193:Granola%2C%20M%C3%BCsli%3APaul%C3%BAns:LOYALTY%3AMixMatchPricePromotion%3A30%2F11-2026%3A06%2F12-2026%3A40%20kr%2Fst",
       "chain": "Hemköp",
       "storeId": "Hemköp:4193",
@@ -20777,7 +20614,7 @@
       "mechanicText": "30 kr/st",
       "category": "Övrigt",
       "validTo": "2026-12-06",
-      "sourceUrl": "https://www.hemkop.se/search/campaigns/offline?q=4193&type=PERSONAL_GENERAL&page=1&size=30&disableMimerSort=true",
+      "sourceUrl": "https://www.hemkop.se/search/campaigns/offline?q=4193&type=PERSONAL_GENERAL&page=0&size=30&disableMimerSort=true",
       "brand": "Head & Shoulders",
       "packageSize": "220-250ml",
       "quantity": 1,
@@ -21402,7 +21239,7 @@
       "mechanicText": "69,95 kr/st",
       "category": "Övrigt",
       "validTo": "2026-12-06",
-      "sourceUrl": "https://www.hemkop.se/search/campaigns/offline?q=4193&type=PERSONAL_GENERAL&page=2&size=30&disableMimerSort=true",
+      "sourceUrl": "https://www.hemkop.se/search/campaigns/offline?q=4193&type=PERSONAL_GENERAL&page=1&size=30&disableMimerSort=true",
       "quantity": 1,
       "price": 69.95,
       "unitPrice": 69.95,
