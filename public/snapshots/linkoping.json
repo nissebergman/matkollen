@@ -4,28 +4,28 @@
     "id": "linkoping",
     "name": "Linköping"
   },
-  "generatedAt": "2026-12-18T07:05:25.934Z",
+  "generatedAt": "2026-12-19T06:42:39.570Z",
   "chains": [
     {
       "chain": "ICA",
       "source": "tjek-ereklamblad",
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T06:40:36.935Z",
-      "lastSuccessAt": "2026-12-18T06:54:54.609Z"
+      "lastAttemptAt": "2026-12-19T06:18:09.336Z",
+      "lastSuccessAt": "2026-12-19T06:32:22.121Z"
     },
     {
       "chain": "Coop",
       "source": "coop-tjek",
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T06:54:54.618Z",
-      "lastSuccessAt": "2026-12-18T07:01:33.465Z"
+      "lastAttemptAt": "2026-12-19T06:32:22.132Z",
+      "lastSuccessAt": "2026-12-19T06:38:48.978Z"
     },
     {
       "chain": "Hemköp",
       "source": "hemkop-first-party",
       "status": "ok",
-      "lastAttemptAt": "2026-12-18T07:01:33.469Z",
-      "lastSuccessAt": "2026-12-18T07:05:25.929Z"
+      "lastAttemptAt": "2026-12-19T06:38:48.982Z",
+      "lastSuccessAt": "2026-12-19T06:42:39.564Z"
     }
   ],
   "stores": [
@@ -7389,7 +7389,7 @@
       "id": "ica:372dCuz:efFm2oslVAxbLZjryIzpE",
       "chain": "ICA",
       "storeId": "ICA:372dCuz",
-      "name": "Färsk kycklinglårfilé ICA",
+      "name": "Färsk kycklinglårfilé",
       "mechanicText": "89 kr",
       "category": "Övrigt",
       "validTo": "2026-12-20",
@@ -7412,7 +7412,7 @@
       "category": "Övrigt",
       "validTo": "2026-12-20",
       "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "1 pcs",
+      "packageSize": "12 pcs",
       "price": 25,
       "unitPrice": 2.0833333333333335,
       "priceUnit": "st",
@@ -7450,48 +7450,12 @@
       "sourceUrl": "https://ereklamblad.se/",
       "packageSize": "330 g",
       "price": 30,
-      "unitPrice": 30.303030303030305,
+      "unitPrice": 90.9090909090909,
       "priceUnit": "kg",
-      "comparisonPriceText": "30,3 kr/kg",
+      "comparisonPriceText": "90,91 kr/kg",
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FP0scDkYM%2Fp-1.webp&w=300&x1r=0.68&x2r=0.94&y1r=0.62&y2r=0.84&s=9a4a592c035f5134e93a32481055ef37",
       "sourceCategory": "fruits-and-vegetables"
-    },
-    {
-      "id": "ica:372dCuz:YuI426vDEPgcaEIjErpFq",
-      "chain": "ICA",
-      "storeId": "ICA:372dCuz",
-      "name": "Färgmixade småtomater i ask",
-      "mechanicText": "25 kr",
-      "category": "Frukt & grönt",
-      "validTo": "2026-12-20",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "350 g",
-      "price": 25,
-      "unitPrice": 71.42857142857142,
-      "priceUnit": "kg",
-      "comparisonPriceText": "71,43 kr/kg",
-      "validFrom": "2026-12-14",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FP0scDkYM%2Fp-1.webp&w=300&x1r=0.72&x2r=0.88&y1r=0.85&y2r=0.92&s=3fe516887f0c65661b2fdf6eb2187658",
-      "sourceCategory": "fruits-and-vegetables"
-    },
-    {
-      "id": "ica:372dCuz:Lxb6M62uaZesVAblEq9ev",
-      "chain": "ICA",
-      "storeId": "ICA:372dCuz",
-      "name": "Läsk",
-      "mechanicText": "79 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-20",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 79,
-      "unitPrice": 11.969696969696969,
-      "priceUnit": "l",
-      "comparisonPriceText": "11,97 kr/l",
-      "validFrom": "2026-12-14",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FP0scDkYM%2Fp-1.webp&w=300&x1r=0.72&x2r=0.88&y1r=0.92&y2r=0.96&s=4e979415204b23bd6f1c533d17427203",
-      "sourceCategory": "beverages"
     },
     {
       "id": "ica:372dCuz:iG29NKzPo2KMzl1FvZA0B",
@@ -9447,7 +9411,7 @@
       "id": "ica:750cypl:SUtVy-5I3vItGLyAHqBVE",
       "chain": "ICA",
       "storeId": "ICA:750cypl",
-      "name": "Färsk kycklinglårfilé ICA",
+      "name": "Färsk kycklinglårfilé",
       "mechanicText": "89 kr",
       "category": "Övrigt",
       "validTo": "2026-12-20",
@@ -9490,9 +9454,9 @@
       "sourceUrl": "https://ereklamblad.se/",
       "packageSize": "330 g",
       "price": 30,
-      "unitPrice": 30.303030303030305,
+      "unitPrice": 90.9090909090909,
       "priceUnit": "kg",
-      "comparisonPriceText": "30,3 kr/kg",
+      "comparisonPriceText": "90,91 kr/kg",
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FCZqVmC9b%2Fp-1.webp&w=300&x1r=0.68&x2r=0.93&y1r=0.62&y2r=0.85&s=39c59d88a1aaf4ef8ab706357444c8bd",
       "sourceCategory": "fruits-and-vegetables"
@@ -9506,7 +9470,7 @@
       "category": "Övrigt",
       "validTo": "2026-12-20",
       "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "1 pcs",
+      "packageSize": "12 pcs",
       "price": 25,
       "unitPrice": 2.0833333333333335,
       "priceUnit": "st",
@@ -12865,24 +12829,6 @@
       "sourceCategory": "garden"
     },
     {
-      "id": "coop:R5G40rz499633RjY21m0n:fNXOjeEtaHCL3dU7JGsKq",
-      "chain": "Coop",
-      "storeId": "Coop:R5G40rz499633RjY21m0n",
-      "name": "Energidryck",
-      "mechanicText": "99 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 99,
-      "unitPrice": 30,
-      "priceUnit": "l",
-      "comparisonPriceText": "30 kr/l",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F0d69H-XQ%2Fp-5.webp&w=300&x1r=0.055&x2r=0.505&y1r=0.538&y2r=0.83&s=f72fa367c508e6155e58d7fc2c9d4767",
-      "sourceCategory": "beverages"
-    },
-    {
       "id": "coop:R5G40rz499633RjY21m0n:ccR0i0IFuwtdZlm_d8UAI",
       "chain": "Coop",
       "storeId": "Coop:R5G40rz499633RjY21m0n",
@@ -13589,24 +13535,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk3qUUCEl%2Fp-1.webp&w=300&x1r=0.33&x2r=0.668&y1r=0.702&y2r=0.97&s=1fbd86a043205a2f9bd33e8c747a79f3",
       "sourceCategory": "dairy-and-cold"
-    },
-    {
-      "id": "coop:lSegmZB4MZVpS_3lKyiRv:JzfVa6G7u3TQefrohhpSI",
-      "chain": "Coop",
-      "storeId": "Coop:lSegmZB4MZVpS_3lKyiRv",
-      "name": "Energidryck",
-      "mechanicText": "99 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 99,
-      "unitPrice": 30,
-      "priceUnit": "l",
-      "comparisonPriceText": "30 kr/l",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk3qUUCEl%2Fp-2.webp&w=300&x1r=0.043&x2r=0.485&y1r=0.533&y2r=0.815&s=df0c0b698f3a4acad717286db56de549",
-      "sourceCategory": "beverages"
     },
     {
       "id": "coop:lSegmZB4MZVpS_3lKyiRv:n0k72oCCzxy15kIN2u_8Z",
@@ -14333,24 +14261,6 @@
       "sourceCategory": "garden"
     },
     {
-      "id": "coop:bg7jH8_cxjKU8dkhF82SS:nR8H2zQhJNLCdgLJ41Tm8",
-      "chain": "Coop",
-      "storeId": "Coop:bg7jH8_cxjKU8dkhF82SS",
-      "name": "Energidryck",
-      "mechanicText": "99 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 99,
-      "unitPrice": 30,
-      "priceUnit": "l",
-      "comparisonPriceText": "30 kr/l",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtDFGHbOQ%2Fp-5.webp&w=300&x1r=0.055&x2r=0.505&y1r=0.538&y2r=0.83&s=9710cd314fb63e7af769049d48ac6fd8",
-      "sourceCategory": "beverages"
-    },
-    {
       "id": "coop:bg7jH8_cxjKU8dkhF82SS:Hd39kfmVxLbvQSMqr2bUk",
       "chain": "Coop",
       "storeId": "Coop:bg7jH8_cxjKU8dkhF82SS",
@@ -15057,24 +14967,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNVmf9plO%2Fp-1.webp&w=300&x1r=0.33&x2r=0.668&y1r=0.702&y2r=0.97&s=1d714ca1096099e52a5db02139aa243b",
       "sourceCategory": "dairy-and-cold"
-    },
-    {
-      "id": "coop:ysuWxKzypOwSApUcvAZ4b:_p2S9XNwTRNUyMSrXePmn",
-      "chain": "Coop",
-      "storeId": "Coop:ysuWxKzypOwSApUcvAZ4b",
-      "name": "Energidryck",
-      "mechanicText": "99 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 99,
-      "unitPrice": 30,
-      "priceUnit": "l",
-      "comparisonPriceText": "30 kr/l",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNVmf9plO%2Fp-2.webp&w=300&x1r=0.043&x2r=0.485&y1r=0.533&y2r=0.815&s=d93a1c94d009bc65d1d6696e6d9709ec",
-      "sourceCategory": "beverages"
     },
     {
       "id": "coop:ysuWxKzypOwSApUcvAZ4b:yJHMTZKYn7B2_i4fRcU6L",
@@ -15801,24 +15693,6 @@
       "sourceCategory": "garden"
     },
     {
-      "id": "coop:Ca-zEv5nLUp_AhPVz5VoL:oO7jsSZHB63t7UOheTgJD",
-      "chain": "Coop",
-      "storeId": "Coop:Ca-zEv5nLUp_AhPVz5VoL",
-      "name": "Energidryck",
-      "mechanicText": "99 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 99,
-      "unitPrice": 30,
-      "priceUnit": "l",
-      "comparisonPriceText": "30 kr/l",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F1XFdR7kF%2Fp-5.webp&w=300&x1r=0.055&x2r=0.505&y1r=0.538&y2r=0.83&s=3a80dd9efd8269f14d170cfd15ce43d0",
-      "sourceCategory": "beverages"
-    },
-    {
       "id": "coop:Ca-zEv5nLUp_AhPVz5VoL:1AhGDzVlLEaeO6OKNrXUd",
       "chain": "Coop",
       "storeId": "Coop:Ca-zEv5nLUp_AhPVz5VoL",
@@ -16511,23 +16385,6 @@
       "sourceCategory": "colonial"
     },
     {
-      "id": "coop:IWyPU7A15Dwpu5ole0K8q:Q7CwharIbZjbeIaJF5fuD",
-      "chain": "Coop",
-      "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
-      "name": "Lösviktsgodis",
-      "mechanicText": "74,9 kr/kg",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 74.9,
-      "unitPrice": 74.9,
-      "priceUnit": "kg",
-      "comparisonPriceText": "74,9 kr/kg",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9w51Mik4%2Fp-1.webp&w=300&x1r=0.654&x2r=0.942&y1r=0.49&y2r=0.686&s=1886ade02979b6de32476b92f29ff980",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:IWyPU7A15Dwpu5ole0K8q:tKigISZNsCSFgFX915_Bq",
       "chain": "Coop",
       "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
@@ -16756,24 +16613,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9w51Mik4%2Fp-2.webp&w=300&x1r=0.35&x2r=0.65&y1r=0.65&y2r=0.88&s=8cb84718b18fb21831fc8017f57197a7",
       "sourceCategory": "meat-and-fish"
-    },
-    {
-      "id": "coop:IWyPU7A15Dwpu5ole0K8q:J7huRJI_g_A-c7wS0vmRg",
-      "chain": "Coop",
-      "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
-      "name": "Energidryck",
-      "mechanicText": "99 kr",
-      "category": "Dryck",
-      "validTo": "2026-12-18",
-      "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "33 cl",
-      "price": 99,
-      "unitPrice": 30,
-      "priceUnit": "l",
-      "comparisonPriceText": "30 kr/l",
-      "validFrom": "2026-12-18",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9w51Mik4%2Fp-3.webp&w=300&x1r=0.1&x2r=0.5&y1r=0.53&y2r=0.78&s=c8cb9580abe5097410106671cd4e3e0e",
-      "sourceCategory": "beverages"
     },
     {
       "id": "coop:IWyPU7A15Dwpu5ole0K8q:iNnvxipWzUZ4nTpTt9chl",
