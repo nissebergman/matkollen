@@ -4,28 +4,28 @@
     "id": "linkoping",
     "name": "Linköping"
   },
-  "generatedAt": "2026-12-19T06:42:39.570Z",
+  "generatedAt": "2026-12-20T06:50:45.261Z",
   "chains": [
     {
       "chain": "ICA",
       "source": "tjek-ereklamblad",
       "status": "ok",
-      "lastAttemptAt": "2026-12-19T06:18:09.336Z",
-      "lastSuccessAt": "2026-12-19T06:32:22.121Z"
+      "lastAttemptAt": "2026-12-20T06:26:03.691Z",
+      "lastSuccessAt": "2026-12-20T06:40:31.481Z"
     },
     {
       "chain": "Coop",
       "source": "coop-tjek",
       "status": "ok",
-      "lastAttemptAt": "2026-12-19T06:32:22.132Z",
-      "lastSuccessAt": "2026-12-19T06:38:48.978Z"
+      "lastAttemptAt": "2026-12-20T06:40:31.498Z",
+      "lastSuccessAt": "2026-12-20T06:46:56.069Z"
     },
     {
       "chain": "Hemköp",
       "source": "hemkop-first-party",
       "status": "ok",
-      "lastAttemptAt": "2026-12-19T06:38:48.982Z",
-      "lastSuccessAt": "2026-12-19T06:42:39.564Z"
+      "lastAttemptAt": "2026-12-20T06:46:56.075Z",
+      "lastSuccessAt": "2026-12-20T06:50:45.253Z"
     }
   ],
   "stores": [
@@ -6072,11 +6072,11 @@
       "category": "Dryck",
       "validTo": "2026-12-20",
       "sourceUrl": "https://ereklamblad.se/",
-      "packageSize": "12 pcs",
+      "packageSize": "33 cl",
       "price": 95,
-      "unitPrice": 3.9583333333333335,
-      "priceUnit": "st",
-      "comparisonPriceText": "3,96 kr/st",
+      "unitPrice": 11.994949494949495,
+      "priceUnit": "l",
+      "comparisonPriceText": "11,99 kr/l",
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FfBWraan1%2Fp-1.webp&w=300&x1r=0.047&x2r=0.334&y1r=0.332&y2r=0.672&s=1537ab01f0190d8a59a85541acbaf7ab",
       "sourceCategory": "beverages"
@@ -12829,23 +12829,6 @@
       "sourceCategory": "garden"
     },
     {
-      "id": "coop:R5G40rz499633RjY21m0n:ccR0i0IFuwtdZlm_d8UAI",
-      "chain": "Coop",
-      "storeId": "Coop:R5G40rz499633RjY21m0n",
-      "name": "Lösviktsgodis",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-19",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 59,
-      "unitPrice": 59,
-      "priceUnit": "kg",
-      "comparisonPriceText": "59 kr/kg",
-      "validFrom": "2026-12-19",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F0d69H-XQ%2Fp-5.webp&w=300&x1r=0.515&x2r=0.965&y1r=0.538&y2r=0.682&s=da4090cb66029f951af26a5d84749ac8",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:R5G40rz499633RjY21m0n:vutsrE-p91Q0H1RQgrOhN",
       "chain": "Coop",
       "storeId": "Coop:R5G40rz499633RjY21m0n",
@@ -13535,23 +13518,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk3qUUCEl%2Fp-1.webp&w=300&x1r=0.33&x2r=0.668&y1r=0.702&y2r=0.97&s=1fbd86a043205a2f9bd33e8c747a79f3",
       "sourceCategory": "dairy-and-cold"
-    },
-    {
-      "id": "coop:lSegmZB4MZVpS_3lKyiRv:n0k72oCCzxy15kIN2u_8Z",
-      "chain": "Coop",
-      "storeId": "Coop:lSegmZB4MZVpS_3lKyiRv",
-      "name": "Lösviktsgodis",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-19",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 59,
-      "unitPrice": 59,
-      "priceUnit": "kg",
-      "comparisonPriceText": "59 kr/kg",
-      "validFrom": "2026-12-19",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2Fk3qUUCEl%2Fp-2.webp&w=300&x1r=0.494&x2r=0.935&y1r=0.533&y2r=0.669&s=7ff8210b9e612d2be1782d65967a6885",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:lSegmZB4MZVpS_3lKyiRv:y18qmKEUVdaMAg7oz_uRO",
@@ -14261,23 +14227,6 @@
       "sourceCategory": "garden"
     },
     {
-      "id": "coop:bg7jH8_cxjKU8dkhF82SS:Hd39kfmVxLbvQSMqr2bUk",
-      "chain": "Coop",
-      "storeId": "Coop:bg7jH8_cxjKU8dkhF82SS",
-      "name": "Lösviktsgodis",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-19",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 59,
-      "unitPrice": 59,
-      "priceUnit": "kg",
-      "comparisonPriceText": "59 kr/kg",
-      "validFrom": "2026-12-19",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FtDFGHbOQ%2Fp-5.webp&w=300&x1r=0.515&x2r=0.965&y1r=0.538&y2r=0.682&s=029d3e85711b692a4c168d359ffbc867",
-      "sourceCategory": "snacks-and-candies"
-    },
-    {
       "id": "coop:bg7jH8_cxjKU8dkhF82SS:aHQD6kIiL152GnES_ksLe",
       "chain": "Coop",
       "storeId": "Coop:bg7jH8_cxjKU8dkhF82SS",
@@ -14967,23 +14916,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNVmf9plO%2Fp-1.webp&w=300&x1r=0.33&x2r=0.668&y1r=0.702&y2r=0.97&s=1d714ca1096099e52a5db02139aa243b",
       "sourceCategory": "dairy-and-cold"
-    },
-    {
-      "id": "coop:ysuWxKzypOwSApUcvAZ4b:yJHMTZKYn7B2_i4fRcU6L",
-      "chain": "Coop",
-      "storeId": "Coop:ysuWxKzypOwSApUcvAZ4b",
-      "name": "Lösviktsgodis",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-19",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 59,
-      "unitPrice": 59,
-      "priceUnit": "kg",
-      "comparisonPriceText": "59 kr/kg",
-      "validFrom": "2026-12-19",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2FNVmf9plO%2Fp-2.webp&w=300&x1r=0.494&x2r=0.935&y1r=0.533&y2r=0.669&s=43ae82a93b40ef7a7d5eb1e12248ed8c",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:ysuWxKzypOwSApUcvAZ4b:7O8PmM44uW-HuE6-l0qje",
@@ -15691,23 +15623,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F1XFdR7kF%2Fp-4.webp&w=300&x1r=0.33&x2r=0.655&y1r=0.71&y2r=0.965&s=58a9ecab427df0f0b1b76e58e18eb8ad",
       "sourceCategory": "garden"
-    },
-    {
-      "id": "coop:Ca-zEv5nLUp_AhPVz5VoL:1AhGDzVlLEaeO6OKNrXUd",
-      "chain": "Coop",
-      "storeId": "Coop:Ca-zEv5nLUp_AhPVz5VoL",
-      "name": "Lösviktsgodis",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-19",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 59,
-      "unitPrice": 59,
-      "priceUnit": "kg",
-      "comparisonPriceText": "59 kr/kg",
-      "validFrom": "2026-12-19",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F1XFdR7kF%2Fp-5.webp&w=300&x1r=0.515&x2r=0.965&y1r=0.538&y2r=0.682&s=d4c8e9bb1cb4efd325945403944e5c46",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:Ca-zEv5nLUp_AhPVz5VoL:zv9Sf2m1j0FKKEeGijl3C",
@@ -16613,23 +16528,6 @@
       "validFrom": "2026-12-14",
       "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9w51Mik4%2Fp-2.webp&w=300&x1r=0.35&x2r=0.65&y1r=0.65&y2r=0.88&s=8cb84718b18fb21831fc8017f57197a7",
       "sourceCategory": "meat-and-fish"
-    },
-    {
-      "id": "coop:IWyPU7A15Dwpu5ole0K8q:iNnvxipWzUZ4nTpTt9chl",
-      "chain": "Coop",
-      "storeId": "Coop:IWyPU7A15Dwpu5ole0K8q",
-      "name": "Lösviktsgodis",
-      "mechanicText": "59 kr",
-      "category": "Godis & snacks",
-      "validTo": "2026-12-19",
-      "sourceUrl": "https://ereklamblad.se/",
-      "price": 59,
-      "unitPrice": 59,
-      "priceUnit": "kg",
-      "comparisonPriceText": "59 kr/kg",
-      "validFrom": "2026-12-19",
-      "imageUrl": "https://image-transformer-api.tjek.com/?u=s3%3A%2F%2Fsgn-prd-assets%2Fuploads%2F9w51Mik4%2Fp-3.webp&w=300&x1r=0.5&x2r=0.9&y1r=0.53&y2r=0.66&s=2b10a0c2843e24c2d63ad280330af7ed",
-      "sourceCategory": "snacks-and-candies"
     },
     {
       "id": "coop:IWyPU7A15Dwpu5ole0K8q:0VZ3Cv5yn2WiIQ8kXlesQ",
@@ -25434,7 +25332,7 @@
       "price": 5,
       "unitPrice": 5,
       "priceUnit": "st",
-      "regularPrice": 11.45,
+      "regularPrice": 13.95,
       "comparisonPriceText": "17,24/kg",
       "validFrom": "2026-12-14",
       "imageUrl": "https://assets.axfood.se/image/upload/f_auto,t_200/07311042000358_C1N0_s01",
